@@ -80,19 +80,19 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aeremc36D Domain Security](https://apis.io/security/aeremc36d/aeremc36d-domain-security/)
+- [Aerem Domain Security](https://apis.io/security/aeremc36d/aeremc36d-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Aeremc36D Plans Pricing](https://apis.io/plans/aeremc36d/aeremc36d-plans-pricing/)
+- [Aerem Plans Pricing](https://apis.io/plans/aeremc36d/aeremc36d-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Aeremc36D Rate Limits](https://apis.io/rate-limits/aeremc36d/aeremc36d-rate-limits/)
+- [Aerem Rate Limits](https://apis.io/rate-limits/aeremc36d/aeremc36d-rate-limits/)
 
 ## Where to find this API
 
@@ -106,7 +106,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 10.9** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 11.9** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
@@ -115,7 +115,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 21.1 |
+| Access clarity | 29.8 |
 
 **Agent readiness 2.5** — human-only
 
@@ -140,8 +140,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 11.5** — Energy & Utilities
+**Regulatory alignment 6.6** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aeremc36d/](https://apis.io/providers/aeremc36d/).
 
